@@ -1,2 +1,3 @@
 # Pages
-[Home](https://github.com/ModMonster/mish/wiki/_)
+[Home](https://github.com/ModMonster/mish/wiki/)
+[Commands](https://github.com/ModMonster/mish/wiki/Commands)
